@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Payroll.BAL/Payroll.BAL.csproj" Id="44e94396-8455-4f46-bfca-ef5ebfa0224a" />
+  <Project Path="../Payroll.DAL/Payroll.DAL.csproj" Id="c3235827-2e1c-4095-96b7-57cdc34fd125" />
+  <Project Path="../Payroll.Model/Payroll.Model.csproj" Id="6dafd048-6447-4306-a613-d74826953ae2" />
+  <Project Path="Payroll.API.csproj" />
+</Solution>
